@@ -1,0 +1,36 @@
+/* Body Styling */
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(250, 244, 234);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgb(250, 244, 234);
+    text-align: center;
+}
+
+.container {
+    background-color: rgb(6, 106, 91);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.container button {
+    color: rgb(6, 106, 91);
+    border-radius: 8px;
+    border-color: rgb(89, 54, 22);
+    background-color: rgb(250, 244, 234);
+    padding: 5px;
+}
+
+.home-link{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgb(250, 244, 234);
+    text-decoration: none;
+    border-radius: 5px;
+}

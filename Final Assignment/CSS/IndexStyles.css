@@ -1,0 +1,138 @@
+/* Body Styling */
+body, h1 {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(250, 244, 234);
+    color: rgb(6, 106, 91);
+    line-height: 1.6;
+}
+
+/* Navigation Styling */
+
+nav{
+    display: flex;
+    justify-content: center;
+    border-color: rgb(124, 89, 68);
+    background: rgb(6, 106, 91);
+    color: rgb(250, 244, 234);
+    padding: 0.5em;
+    position: fixed;
+    width: 100%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    margin-right: 1em;
+}
+
+.nav-links a {
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    width: 25px;
+    height: 18px;
+    justify-content: space-between;
+}
+
+.hamburger span {
+    background: #fcfcfc;
+    height: 30px;
+    width: 100%;
+    border-radius: 2px;
+}
+
+nav ul li a:hover{
+    color: rgb(124, 89, 68);
+}
+
+/* Hero Section Styling */
+.hero{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    background-color: rgb(6, 106, 91);
+    color: rgb(250, 244, 234);
+    text-align: center;
+}
+
+img {
+    width: 100%;
+}
+
+
+/* Holiday Season Menu */
+
+.container {
+    border: 1px solid rgb(6, 106, 91);
+    background-color: rgb(254, 233, 211);
+    padding: 1px;
+    margin: 1px;
+    width: 100%;    
+    height: auto;
+}
+
+.container h2{
+    text-align: center;
+}
+.container p{
+    text-align: center;
+}
+
+.container img {
+    border: 1px solid rgb(6, 106, 91);
+    margin: 0px 0px 15px 20px;
+    width: 150px;
+    align-items: center;
+}
+
+#firstrowlabels{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+
+#egglatte{
+    text-align: right;
+}
+
+#firstrow{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+#secondrowlabels{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+
+#secondrow{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}

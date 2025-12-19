@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emily's Coffee Company - Contact Page</title>
+    <link rel="icon" type="image/x-icon" href="Media/favicon_io/favicon.ico">
+    <link rel="stylesheet" href="CSS/ContactStyles.css"
+</head>
+<body>
+    <!-- Header/Nav Section -->
+    <header>
+        <nav>
+        <!-- hidden checkbox-->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle"/>
+
+            <!-- hamburger icon -->
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#">MENU</a></li>
+                <li><a href="#">ORDER</a></li>
+                <li><a href="about.html"">COFFEE</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+       </nav>
+    </header>
+    <br>
+    <br>
+
+    <h1 id="greeting"></h1>
+    
+    <h2>Contact Us</h2>
+    <p>Reach out to us and let us know if there is anything we can do for you</p>
+  <!-- Form Section -->
+    <form action="ThankYou.html">
+        <label for="fname">First Name:</label>
+        <br>
+        <input type="text" id="fname" name="fname" placeholder="Enter your first name">
+        <br>
+        <label for="lname">Last Name:</label>
+        <br>
+        <input type="text" id="lname" name="lname" placeholder="Enter your last name">
+        <br>
+        <label for="phone">Phone Number:</label>
+        <br>
+        <input type="text" id="phone" name="phone" placeholder="Enter phone number">
+            <br>
+            <input type="radio" name="personal">
+            <label>Personal</label>
+            <br>
+            <input type="radio" name="home">
+            <label>Home</label>
+            <br>
+            <input type="radio" name="work">
+            <label>Work</label>
+            <br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="text" id="email" name="email" placeholder="example@gmail.com">
+            <br>
+            <input type="radio" name="personal">
+            <label>Personal</label>
+            <br>
+            <input type="radio" name="work">
+            <label>Work</label>
+            <br>
+            <input type="radio" name="other">
+            <label>Other</label>
+            <br>
+        <label for="subject">Subject:</label>
+        <br>
+        <p>Please select all that may apply.</p>
+            <input type="checkbox" name="customer">
+            <label>Customer Service</label>
+            <br>
+            <input type="checkbox" name="food">
+            <label>Food & Beverage Quality</label>
+            <br>
+            <input type="checkbox" name="market">
+            <label>Market Retail</label>
+            <br>
+            <input type="checkbox" name="coffee">
+            <label>Our Coffee</label>
+            <br>
+            <input type="checkbox" name="other">
+            <label>Other</label>
+        <br>
+        <input type="text" id="subject" name="subject" placeholder="Other subject">
+        <br>
+        <label for="Message">Message:</label>
+        <br>
+        <textarea>Message</textarea>
+        <br>
+        <button type="submit" onclick="ThankYou.html='ThankYou.html'">Submit</button>
+        <br>
+        <button type="reset">Reset</button>
+    </form>
+
+    <script src="JS/Contactscript.js"></script>
+        
+  <!-- Footer Section -->
+    <br/>
+    <footer>
+        <p>&copy; 2025 Emily's Coffee Company | Locally Owned & Operated </p>
+    </footer>   
+</body>
+</html>

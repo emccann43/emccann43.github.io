@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Emily's Coffee Company - HOME PAGE</title>
+    <link rel="icon" type="image/x-icon" href="Media/favicon_io/favicon.ico">
+    <link rel="stylesheet" href="CSS/IndexStyles.css">
+</head>
+<body>
+    <!-- Header/Nav Section -->
+    <header>
+        <nav>
+        <!-- hidden checkbox-->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle"/>
+
+            <!-- hamburger icon -->
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#">MENU</a></li>
+                <li><a href="#">ORDER</a></li>
+                <li><a href="about.html">COFFEE</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+       </nav>
+    </header>
+    <br>
+    <br>
+
+    <h1>Emily's Coffee Company - ECC</h1>
+
+    <!-- Hero section -->
+     <section class="hero" role="banner" aria-label="Hero section">
+        <br>
+        <h2>Welcome!</h2>
+        <br>
+        <img src="Media/hcs.jpg" alt="Christmas Coffee Shop">
+     </section>
+
+     <!-- Main Content -->
+    
+    <div class="container">
+    <h2>Winter Holiday Seasonal Menu</h2>
+    <p>Savor this holiday season with our festive and specially crafted winter drinks menu for all your December needs.</p>
+    <div id="firstrowlabels">
+        <div id="cclatte">
+            <p><u>CHRISTMAS COOKIE LATTE</u></p>
+            <p>Sugar Cookie, Vanilla, & Almond</p>
+        </div>
+        <div id="ginlatte">
+            <p><u>GINGERBREAD LATTE</u></p>
+            <p>Gingerbread, Toasted Marshmallow, & Shortbread</p>
+        </div>
+        <div id="chesnutlatte">
+            <p><u>CHESTNUT PRALINE LATTE</u></p>
+            <p>Chestnut, Almond, Ghiradelli White Chocolate, & Praline</p>
+        </div>
+        <div id="egglatte">
+            <p><u>EGGNOG COLD BREW</u></p>
+            <p>Eggnog & Caramel</p>
+        </div>
+    </div> 
+    <br/>
+    <div id="firstrow">
+        <img src="Media/ccl.jpg" alt="Christmas Cookie Latte">
+        <br/>
+        <img src="Media/ggl.jpg" alt="Gingerbread Latte">
+        <br/>
+        <img src="Media/cpl.jpg" alt="Chestnut Praline Latte">
+        <br/>
+        <img src="Media/egc.jpg" alt="Eggnog Cold Brew">
+        <br/>
+    </div>
+    <br/>
+    <div id="secondrowlabels">
+        <div>
+            <p><u>WHITE PEPPERMINT MOCHA</u></p>
+            <p>Ghiradelli White Chocolate & Peppermint</p>
+        </div>
+        <div>
+            <p><u>CANDY CANE CHAI</u></p>
+            <p>Peppermint & Chai</p>
+        </div>
+        <div>
+            <p><u>GRINCH MATCHA</u></p>
+            <p>Ginger Bread & Matcha</p>
+        </div>
+        <div>
+            <p><u>CRANBERRY SPRITZER</u></p>
+            <p>Red Lotus, Cranberry, & Vanilla</p>
+        </div>
+    </div>
+    <br/>
+    <div id="secondrow">
+            <img src="Media/wpm.jpg" alt="White Peppermint Mocha">
+            <br/>
+            <img src="Media/ccc.jpeg" alt="Candy Cane Chai">
+            <br/>
+            <img src="Media/gmm.webp" alt="Grinch Matcha">
+            <br/>
+            <img src="Media/crs.jpg" alt="Cranberry Spritzer">
+            <br/>
+    </div>
+    </div>
+
+    <h2> Christmas Countdown!</h2>
+            <label for="countInput">How many more days till Christmas?</label>
+            <input type="number" id="countInput" min="1" placeholder="Enter a positive number">
+
+            <button onclick="startCountdown()">I hear sleigh bells</button>
+            <p>Here's the count.</p>
+            <h3 id="display"></h3>
+
+    <script src="JS/Indexscript.js"></script>
+
+    <h2>Current Hours</h2>
+    <p>Monday - Wednesday           6:00 am - 7:00 pm</p>
+    <p>Thrursday - Friday           6:00 am - 8:00 pm</p>
+    <p>Saturday                     7:00 am - 8:00 pm</p>
+    <p>Sunday                       8:00 am - 6:00 pm</p>
+
+    <br>
+
+    <h3>Location</h3>
+    <p>4037 Timber Rd</p>
+    <p>Greenville, SC 29601</p>
+
+    <!-- Footer Section -->
+
+        <p>&copy; 2025 Emily's Coffee Company | Locally Owned & Operated </p>
+    </footer>
+</body>
+</html>
